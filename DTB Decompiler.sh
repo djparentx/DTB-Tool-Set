@@ -1,9 +1,7 @@
 #!/bin/bash
 
 # ----------------------------------------------------------
-# 			  R36H Pro Max CPU 1512Mhz Overclock 
-#						 by djparent
-#     Based on initial discovery and work by u/Wivi2013
+# DTB Decompiler
 # ----------------------------------------------------------
 
 if [ "$(id -u)" -ne 0 ]; then
